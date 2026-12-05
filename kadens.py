@@ -10,14 +10,27 @@
 # brute force takes o(n sqr) but kadane solves in o(n)
 
 
-def max_subarray(arr):
-    current_sum = arr[0]
-    maximum_sum = arr[0]
-    for i in range(1,len(arr)):
-        current_sum = max(arr[i],current_sum + arr[i])
-        maximum_sum = max(maximum_sum,current_sum)
-    return maximum_sum
+# def max_subarray(arr):
+#     current_sum = arr[0]
+#     maximum_sum = arr[0]
+#     for i in range(1,len(arr)):
+#         current_sum = max(arr[i],current_sum + arr[i])
+#         maximum_sum = max(maximum_sum,current_sum)
+#     return maximum_sum
 
-arr=[1,2,4,5,6,2,5]
+# arr=[1,2,4,5,6,2,5]
 
-print(max_subarray(arr))
+# print(max_subarray(arr))
+
+def large(arr):
+    largest=arr[0]
+    for num in arr:
+        if num > largest:
+            largest=num
+    second=-1
+    for num in arr:
+        if num !=largest and num>second:
+            second=num
+    return second
+arr=[10,20,30,4,0]
+print(large(arr))
