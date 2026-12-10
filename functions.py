@@ -45,11 +45,22 @@
 
 # *args= multiple postional argument accept the n number of argument stores them in tuple
 
-def sum(*args):
-    total =0
-    for num in args:
-        total +=num
-    return total
+# def sum(*args):
+#     total =0
+#     for num in args:
+#         total +=num
+#     return total
 
-print(sum(10,20,30))
-print(sum(5,5,5))
+# print(sum(10,20,30))
+# print(sum(5,5,5))
+
+
+# def student(**kwargs):
+#     for key,value in kwargs.items():
+#         print(key,":",value)
+# student(name="anusha",subject="DSA")
+
+# def student(*args,**kwargs):
+#     print("postional",args)
+#     print("keyword",kwargs)
+# student("anusha","devwloper", age=20,city="nyc")
