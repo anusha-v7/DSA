@@ -64,3 +64,17 @@
 #     print("postional",args)
 #     print("keyword",kwargs)
 # student("anusha","devwloper", age=20,city="nyc")
+
+# lambda : it is a small funtion writen in single line without susing def keyword
+#syntax
+# lambda arguments: expression
+
+def square(n):
+    return n*n
+print(square(5))
+
+square = lambda n: n*n
+print(square(5))
+
+multiple = lambda a,b: a+b
+print(multiple(10,30))
