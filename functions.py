@@ -93,5 +93,9 @@
 # result = list(filter(lambda x:x%2 == 0,num))
 # print(result)
 
+#local variable:  a function created inside a function called a locla variable 
 
-
+def student():
+    name="anusha"
+    print(name)
+student()
