@@ -29,3 +29,11 @@
 # print(next(iterator))
 
 
+#yeild or generator : a special type pf function that produces value one at a time instad of returning all values at once 
+
+# yeild : sends a value and pauses the function remebering its state so it can continue later
+
+#return : sends a result and terminates the function 
+
+ 
+
