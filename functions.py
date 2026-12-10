@@ -95,7 +95,17 @@
 
 #local variable:  a function created inside a function called a locla variable 
 
-def student():
-    name="anusha"
-    print(name)
-student()
+# def student():
+#     name="anusha"
+#     print(name)
+# student()
+
+#global variable: created outside a funtion is called global variable 
+
+# name="anusha"
+# def student():
+#     print(name)
+
+# student()
+# print(name)
+
