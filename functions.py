@@ -18,7 +18,38 @@
 
 
 #return statement
-def add(a,b):
-    return a+b
-result=add(10,20)
-print(result)
+# def add(a,b):
+#     return a+b
+# result=add(10,20)
+# print(result)
+
+# def mult(a,b):
+#     return a*b
+# result=mult(2,3)
+# print(result)
+
+# return: returns back value to the further Use
+# print: prints the function
+
+# def guest(name="guest"):
+#     print("welcome",name)
+# guest()
+# guest("anusha")
+
+#Create a function calculate_area(length, width) that returns the area of a rectangle.
+
+# def area(length,width):
+#     return length*width
+# result=area(10,20)
+# print(result)
+
+# *args= multiple postional argument accept the n number of argument stores them in tuple
+
+def sum(*args):
+    total =0
+    for num in args:
+        total +=num
+    return total
+
+print(sum(10,20,30))
+print(sum(5,5,5))
