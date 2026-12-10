@@ -69,12 +69,20 @@
 #syntax
 # lambda arguments: expression
 
-def square(n):
-    return n*n
-print(square(5))
+# def square(n):
+#     return n*n
+# print(square(5))
 
-square = lambda n: n*n
-print(square(5))
+# square = lambda n: n*n
+# print(square(5))
 
-multiple = lambda a,b: a+b
-print(multiple(10,30))
+# multiple = lambda a,b: a+b
+# print(multiple(10,30))
+
+# map() applies a funtion to every element
+
+# num=[1,2,3,4]
+ 
+# result=list(map(lambda a: a*2,num))
+# print(result)
+
