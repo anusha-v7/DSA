@@ -110,4 +110,14 @@
 # print(name)
 
 
+#nonlocal : used in nested function to modify a variable belonging to nearest enclosing funt
+
+def outer():
+    count=10
+    def inner():
+        nonlocal count
+        count = 20
+    inner()
+    print(count)
+outer()
 
