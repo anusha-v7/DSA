@@ -20,7 +20,7 @@ class prefix:
             answer=self.prefix[right]
         else:
             answer=self.prefix[right]-self.prefix[left-1]
-        print(answer)
+        print(f"the answer is {answer}")
      
  
 
