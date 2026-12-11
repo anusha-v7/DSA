@@ -22,7 +22,6 @@ class prefix:
             answer=self.prefix[right]-self.prefix[left-1]
         print(f"the answer is {answer}")
      
- 
 
 p=prefix([1,2,3,4,5,6])
 p.sum()
