@@ -57,3 +57,29 @@ target=70
 s.twosum(nums,target)"""
 
 
+
+def two_sum(arr,target):
+    left,right=0,len(arr)-1
+    while left<right:  
+        answer =arr[left]+arr[right]
+
+        if answer == target:
+            return True
+            print( arr[left],arr[right])
+             
+             
+        elif answer<target:
+            left +=1
+        else:
+            right -=1
+    return False
+
+arr=[1,2,3,4,5,6,7,8,9]
+target=16
+if two_sum(arr,target):
+    print("found \n the values are  :")
+    
+else:
+    print("not found ")
+
+ 
