@@ -64,8 +64,9 @@ def two_sum(arr,target):
         answer =arr[left]+arr[right]
 
         if answer == target:
-            return True
             print( arr[left],arr[right])
+            return True
+             
              
              
         elif answer<target:
