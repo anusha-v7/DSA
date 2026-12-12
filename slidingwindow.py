@@ -20,3 +20,5 @@
 #     print("not found ")
 
 
+# fixed window size :  when the probelm ask to calculate consecutive window size 
+
